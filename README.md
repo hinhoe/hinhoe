@@ -1,73 +1,29 @@
-HI
-# HI
-## HI
-### hHI
-#### HI
-##### HI
-###### HI
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=1000&color=B198E1&vCenter=true&width=500&lines=HI" />
-</p>
-
-```text
-                         .-=========-.
-                    _.-'               '-._
-                 .-'                       '-.
-              .-'_____________________________'-.
-            .'                                   '.
-           /_______________________________________\
-        __/    \___/    \___/    \___/    \___     \__
-       /_______________________________________________\
-              \       \       |       /       /
-               \_______\______|______/_______/
-                    \       \ | /       /
-                     \_______\|/_______/
-```
+<div align="center">
+ Hi, I'm Châu Hoàng Quang Huy<br>
+Student at <a href="https://ut.edu.vn/">University of Transport Ho Chi Minh City (UTH)</a>
+   
+  
 
 
+ 
 
-<p align="center">
-  <img src="./ufo.svg" width="100%">
-</p>
+---
 
+## GitHub activity
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&color=B198E1&center=true&vCenter=true&width=600&lines=hi" />
-</p>
-
-<p align="center">
-
-╔════════════════════════════════════════════════════════════
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=300&pause=800&color=B198E1&center=true&vCenter=true&width=850&height=80&lines=TAO+DEP+TRAI+VCL;HOHOHOHO" />
-════════════════════════════════════════════════════════════╝
-
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=36&duration=300&pause=1000&color=B198E1&center=true&vCenter=true&width=800&height=70&lines=TAO;DEP;TRAI;VCL;HOHOHOHO" />
-</p>
-
-##
 <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/hinhoe/hinhoe/output/github-contribution-grid-snake-dark.svg"
-  />
-
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/hinhoe/hinhoe/output/github-contribution-grid-snake.svg"
-  />
-
-  <img
-    alt="GitHub Contribution Snake"
-    src="https://raw.githubusercontent.com/hinhoe/hinhoe/output/github-contribution-grid-snake.svg"
-  />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hinhoe/hinhoe/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hinhoe/hinhoe/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution activity" src="https://raw.githubusercontent.com/hinhoe/hinhoe/output/github-contribution-grid-snake.svg" />
 </picture>
 
-##
+---
 
-<p align="center">
-  <img src=".github/assets/sonic-devil.gif" width="1000">
-</p>
+<div align="center">
+  <sub>Thanks for stopping by. Have a great day!</sub>
+</div>
+
+<div align="center">
+  <img src="./ufo.svg" alt="Decorative UFO illustration" width="100%" />
+</div>
 
